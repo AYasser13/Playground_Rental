@@ -53,7 +53,7 @@ NEXT_PUBLIC_APP_URL="http://localhost:3000"
 
 # Admin emails
 ADMIN_EMAIL="admin@playground.dev"
-SUPER_ADMIN_EMAIL="ay123578@gmail.com"
+SUPER_ADMIN_EMAIL="admin@gmail.com"
 \`\`\`
 
 ### Installation
