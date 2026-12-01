@@ -35,7 +35,7 @@ Create a `.env` file in the root directory with the following variables (see `.e
 
 \`\`\`env
 # Database
-DATABASE_URL="mysql://USER:PASSWORD@localhost:3306/playground_rental"
+DATABASE_URL="
 
 # JWT
 JWT_SECRET="a-very-long-random-secret-key"
@@ -53,7 +53,7 @@ NEXT_PUBLIC_APP_URL="http://localhost:3000"
 
 # Admin emails
 ADMIN_EMAIL="admin@playground.dev"
-SUPER_ADMIN_EMAIL="admin@gmail.com"
+SUPER_ADMIN_EMAIL="superadmin@gmail.com"
 \`\`\`
 
 ### Installation
@@ -99,7 +99,7 @@ SUPER_ADMIN_EMAIL="admin@gmail.com"
 
 ## Default Super Admin Account
 
-Email: ay123578@gmail.com
+Email: superadmin@gmail.com
 Password: ABCD@1234
 
 ## API Routes
